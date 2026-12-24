@@ -1,0 +1,63 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "Ronak Yadav",
+    "email": "ronakyadav1609@gmail.com",
+    "description": "India-based student and open-source contributor working on developer tooling and systems reliability. This individual funding request supports my part-time work on Knot; it does not claim to represent all contributors.",
+    "webpageUrl": {
+      "url": "https://github.com/roonakyadav"
+    }
+  },
+  "projects": [
+    {
+      "guid": "knot",
+      "name": "Knot",
+      "description": "Electron desktop workspace for project and session management, human-controlled local agent execution, process lifecycle management, verified remote connection states and sanitized diagnostics. The proposed funding focuses on reliability and release readiness rather than UI redesign. The package declares ISC; confirming the standalone license notice is a first-month milestone.",
+      "webpageUrl": {
+        "url": "https://github.com/roonakyadav/knot-funding-proposal"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/axonel/knot"
+      },
+      "licenses": [
+        "spdx:ISC"
+      ],
+      "tags": [
+        "developer-tools",
+        "desktop",
+        "linux",
+        "electron",
+        "typescript",
+        "testing",
+        "security",
+        "reliability"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "grant-disbursement",
+        "type": "other",
+        "description": "Grant disbursement arrangements to be agreed directly with FOSS United after approval. No payment account details are published."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "three-month-maintenance",
+        "status": "active",
+        "name": "Knot: three-month reliability and release-readiness maintenance",
+        "description": "Request INR 75,000 total for three months of part-time development and testing (INR 25,000/month). Month 1: reproducible Linux build and packaging baseline, CI and lockfile fixes, and license notice verification. Month 2: process lifecycle, connection-state reconciliation, log-redaction and regression tests. Month 3: CI and AppImage validation, contribution documentation, public progress report and release candidate if gates pass. Deliverables are public issue/PR/commit links, reproducible checks and monthly reports. Full proposal: https://github.com/roonakyadav/knot-funding-proposal. Proposed, not yet funded.",
+        "amount": 75000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "grant-disbursement"
+        ]
+      }
+    ]
+  }
+}
