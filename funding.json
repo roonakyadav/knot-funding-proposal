@@ -50,7 +50,7 @@
         "guid": "three-month-maintenance",
         "status": "active",
         "name": "Knot: three-month reliability and release-readiness maintenance",
-        "description": "Request INR 75,000 total for three months of part-time development and testing (INR 25,000/month). Month 1: reproducible Linux build and packaging baseline, CI and lockfile fixes, and license notice verification. Month 2: process lifecycle, connection-state reconciliation, log-redaction and regression tests. Month 3: CI and AppImage validation, contribution documentation, public progress report and release candidate if gates pass. Deliverables are public issue/PR/commit links, reproducible checks and monthly reports. Full proposal: https://github.com/roonakyadav/knot-funding-proposal. Proposed, not yet funded.",
+        "description": "INR 75,000 for three months of part-time development (INR 25,000/month). M1: Linux build, CI/lockfile and license notice verification. M2: process lifecycle, connection-state and log-redaction regression tests. M3: CI and AppImage validation, documentation, progress report and release candidate if gates pass. Public PRs, reproducible checks and monthly updates. Details: https://github.com/roonakyadav/knot-funding-proposal. Proposed, not funded.",
         "amount": 75000,
         "currency": "INR",
         "frequency": "one-time",
